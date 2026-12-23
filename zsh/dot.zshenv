@@ -8,3 +8,6 @@
 if [[ ! ${ZDOTDIR:-${HOME}}/.zimrc -nt $HOME/.zshenv.local ]]; then
   touch ${ZDOTDIR:-${HOME}}/.zimrc
 fi
+
+# uv
+export PATH="$HOME/.local/bin:$PATH"
