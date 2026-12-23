@@ -24,4 +24,4 @@ fi
 [[ $commands[dust] ]]    && alias du='dust'
 [[ $commands[procs] ]]   && alias ps='procs'
 [[ $commands[btm] ]]     && alias top='btm'
-[[ $commands[lazygit] ]] && alias lg='lazygit'
+[[ $commands[lazygit] ]] && alias lg='LG_CONFIG_FILE="$HOME/.config/lazygit/config.yml" lazygit'

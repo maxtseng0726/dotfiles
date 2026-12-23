@@ -17,8 +17,10 @@ this repo and the change is live immediately.
 | Folder / file | What it configures |
 | --- | --- |
 | [`git/`](git/) | Git settings, aliases, and a global ignore list |
+| [`lazygit/`](lazygit/) | Terminal UI for Git, configured with `git-delta` |
 | [`starship/`](starship/) | Ready-made themes for the [Starship](https://starship.rs) shell prompt |
 | [`tmux/`](tmux/) | The [tmux](https://github.com/tmux/tmux) terminal multiplexer |
+| [`yazi/`](yazi/) | Blazing fast terminal file manager |
 | [`zsh/`](zsh/) | The Zsh shell, powered by the [Zim](https://zimfw.sh) framework |
 | `Makefile` | The installer — runs every folder's `link.sh` for you |
 
@@ -36,6 +38,10 @@ brew install git-delta   # nicer Git diffs (required by the git config)
 brew install tmux         # terminal multiplexer
 brew install starship     # optional prompt themes
 brew install mise          # optional runtime/version manager used by zsh
+
+# Modern CLI utilities & TUI tools (optional, auto-detected by zsh)
+brew install eza bat dust procs bottom zoxide fzf atuin thefuck lazygit
+brew install yazi ffmpegthumbnailer sevenzip jq poppler resvg imagemagick
 ```
 
 ## Install
@@ -65,7 +71,7 @@ predictable:
   if they don't already exist**, so the installer never clobbers your personal edits. These
   local files are meant to stay on your machine, not in the repo.
 
-Tool configs (git, starship, tmux) link into `~/.config/<tool>/` — the standard
+Tool configs (git, lazygit, starship, tmux, yazi) link into `~/.config/<tool>/` — the standard
 [XDG config location](https://specifications.freedesktop.org/basedir-spec/latest/).
 
 ## License

@@ -16,8 +16,10 @@ macOS 開發環境的個人設定檔（「dotfiles」）。
 | 資料夾 / 檔案 | 設定的對象 |
 | --- | --- |
 | [`git/`](git/) | Git 設定、別名（alias）與全域忽略清單 |
+| [`lazygit/`](lazygit/) | 終端機 Git 圖形化介面（串接 `git-delta`） |
 | [`starship/`](starship/) | 現成的 [Starship](https://starship.rs) shell 提示字元主題 |
 | [`tmux/`](tmux/) | [tmux](https://github.com/tmux/tmux) 終端機多工器 |
+| [`yazi/`](yazi/) | 極速終端機檔案總管 |
 | [`zsh/`](zsh/) | 由 [Zim](https://zimfw.sh) 框架驅動的 Zsh shell |
 | `Makefile` | 安裝程式——會幫你執行每個資料夾的 `link.sh` |
 
@@ -35,6 +37,10 @@ brew install git-delta   # 更好看的 Git diff（git 設定必需）
 brew install tmux         # 終端機多工器
 brew install starship     # 選用的提示字元主題
 brew install mise          # zsh 使用的選用執行環境／版本管理工具
+
+# 現代化 CLI 替代工具與 TUI（選用，zsh 會自動偵測啟用）
+brew install eza bat dust procs bottom zoxide fzf atuin thefuck lazygit
+brew install yazi ffmpegthumbnailer sevenzip jq poppler resvg imagemagick
 ```
 
 ## 安裝
@@ -61,7 +67,7 @@ make links
   各機器專用的微調（你的名字、機密、一次性覆寫）。它們**只在不存在時才會被複製**，所以安裝
   程式絕不會覆蓋你的個人修改。這些 local 檔案應留在你的機器上，不進 repo。
 
-工具設定（git、starship、tmux）會連結進 `~/.config/<tool>/`——這是標準的
+工具設定（git、lazygit、starship、tmux、yazi）會連結進 `~/.config/<tool>/`——這是標準的
 [XDG 設定位置](https://specifications.freedesktop.org/basedir-spec/latest/)。
 
 ## 授權
